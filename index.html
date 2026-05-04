@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Romilton | Tamil Christian Books</title>
+    <meta
+      name="description"
+      content="Discover Tamil Christian books by Pastor Romilton. Read online, download books, and explore resources for prayer, discipleship, and spiritual growth."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand" href="#top" aria-label="Romilton home">
+          <span class="brand-mark">R</span>
+          <span class="brand-text">
+            <strong>Romilton</strong>
+            <small>Pastor &amp; Tamil Christian Author</small>
+          </span>
+        </a>
+
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="#about">About</a>
+          <a href="#featured-books">Books</a>
+          <a href="#library">Library</a>
+          <a href="#reader">Reader</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Tamil Christian literature for families, churches, and readers</p>
+            <h1>Showcasing Romilton’s books with simple reading and download access.</h1>
+            <p class="hero-text">
+              Romilton is a pastor and author of Tamil Christian books. This website is
+              designed to introduce his ministry, showcase his published works, and help
+              readers discover books they can read online or download for personal
+              devotion and study.
+            </p>
+
+            <div class="hero-actions">
+              <a class="button button-primary" href="#library">Browse the Library</a>
+              <a class="button button-secondary" href="#reader">Read Online</a>
+            </div>
+
+            <dl class="hero-stats" aria-label="Book and ministry highlights">
+              <div>
+                <dt>12+</dt>
+                <dd>Tamil ministry titles</dd>
+              </div>
+              <div>
+                <dt>3</dt>
+                <dd>Featured books on this page</dd>
+              </div>
+              <div>
+                <dt>24/7</dt>
+                <dd>Online reading access</dd>
+              </div>
+            </dl>
+          </div>
+
+          <aside class="hero-panel">
+            <div class="panel-card">
+              <p class="panel-label">Featured ministry highlight</p>
+              <h2>Books that speak to prayer, discipleship, and daily faith.</h2>
+              <p>
+                From family devotionals to practical biblical teaching, Romilton’s books
+                are intended to guide believers toward Christ-centered living in every
+                season of life.
+              </p>
+              <div class="panel-tags">
+                <span>Tamil</span>
+                <span>Pastoral teaching</span>
+                <span>Spiritual growth</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container section-grid">
+          <div>
+            <p class="section-label">About Romilton</p>
+            <h2>A pastor, teacher, and author serving readers through Tamil Christian writing.</h2>
+          </div>
+          <div class="section-copy">
+            <p>
+              Pastor Romilton writes books that help readers understand Scripture,
+              strengthen prayer, and grow in practical obedience to Jesus Christ. His
+              writing is focused on clarity, encouragement, and faithful biblical
+              application for ordinary believers.
+            </p>
+            <p>
+              This website serves as a digital showcase for his books so readers can
+              explore titles, preview selected chapters online, and download available
+              resources for church use, family devotions, and personal spiritual growth.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section trust-section">
+        <div class="container trust-grid">
+          <article class="trust-card">
+            <p class="section-label">Mission</p>
+            <h3>Make solid Tamil Christian teaching easy to access.</h3>
+            <p>
+              The platform is built to help readers find biblically grounded books
+              quickly and begin reading without friction.
+            </p>
+          </article>
+          <article class="trust-card">
+            <p class="section-label">Audience</p>
+            <h3>Readers, churches, prayer groups, and families.</h3>
+            <p>
+              Romilton’s books are suited for individual study, fellowship discussion,
+              pastoral care, and encouragement in daily life.
+            </p>
+          </article>
+          <article class="trust-card">
+            <p class="section-label">Format</p>
+            <h3>Browse, preview, read, and download from one place.</h3>
+            <p>
+              Visitors can filter titles, read book excerpts in the built-in reader, and
+              download available sample files instantly.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section-accent" id="featured-books">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="section-label">Featured Books</p>
+              <h2>Selected titles from Romilton’s Tamil Christian collection.</h2>
+            </div>
+            <p class="section-intro">
+              Featured books are highlighted here for quick discovery, with actions to
+              read excerpts online and download sample files.
+            </p>
+          </div>
+
+          <div class="featured-grid" id="featuredBooks"></div>
+        </div>
+      </section>
+
+      <section class="section" id="library">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="section-label">Digital Library</p>
+              <h2>Search Romilton’s books by topic, category, or title.</h2>
+            </div>
+            <p class="section-intro">
+              Use the library to discover devotionals, teaching resources, and practical
+              faith titles prepared for Tamil readers.
+            </p>
+          </div>
+
+          <div class="library-toolbar">
+            <label class="search-field" for="bookSearch">
+              <span class="sr-only">Search books</span>
+              <input
+                id="bookSearch"
+                type="search"
+                placeholder="Search books, themes, or categories"
+              />
+            </label>
+            <p class="results-text" id="resultsText">Showing all available books.</p>
+          </div>
+
+          <div class="library-grid" id="libraryGrid"></div>
+        </div>
+      </section>
+
+      <section class="section reader-section" id="reader">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="section-label">Online Reader</p>
+              <h2>Read selected excerpts directly on the website.</h2>
+            </div>
+            <p class="section-intro">
+              Click “Read now” from any book card to load the introduction and sample
+              sections into the reader below.
+            </p>
+          </div>
+
+          <div class="reader-card">
+            <div class="reader-meta">
+              <p class="reader-kicker" id="readerCategory">Select a book</p>
+              <h3 id="readerTitle">Romilton Digital Reader</h3>
+              <p id="readerDescription">
+                Choose a title from the library to begin reading an excerpt here.
+              </p>
+              <a
+                class="button button-secondary reader-download"
+                id="readerDownload"
+                href="#library"
+              >
+                Download sample
+              </a>
+            </div>
+            <article class="reader-content" id="readerContent">
+              <p>
+                The reader supports both Tamil and English presentation so visitors can
+                preview the voice, structure, and pastoral focus of each book before
+                downloading it.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section cta-section">
+        <div class="container cta-card">
+          <div>
+            <p class="section-label">Share and support the ministry</p>
+            <h2>Help readers discover Tamil Christian books that strengthen faith and understanding.</h2>
+            <p>
+              Churches, families, and reading groups can use this library to access
+              teaching resources and devotional material in one place.
+            </p>
+          </div>
+          <a class="button button-primary" href="#contact">Contact Romilton</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div class="container footer-grid">
+        <div>
+          <h2>Romilton</h2>
+          <p>
+            Tamil Christian books for biblical teaching, spiritual encouragement, and
+            Christ-centered daily living.
+          </p>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#featured-books">Featured Books</a></li>
+            <li><a href="#library">Library</a></li>
+            <li><a href="#reader">Reader</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <ul>
+            <li><a href="mailto:hello@romiltonbooks.org">hello@romiltonbooks.org</a></li>
+            <li><a href="tel:+910000000000">+91 00000 00000</a></li>
+            <li>Available for church, reader, and ministry enquiries</li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
