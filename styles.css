@@ -1,0 +1,279 @@
+:root {
+  --bg: #0f1220;
+  --panel: #171b2f;
+  --panel-soft: #1f2540;
+  --text: #f3f5ff;
+  --muted: #c8cdea;
+  --primary: #5b7cff;
+  --primary-hover: #7e95ff;
+  --outline: #34406f;
+  --success: #57c58d;
+  --shadow: 0 16px 40px rgba(0, 0, 0, 0.25);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, "Noto Sans Tamil", sans-serif;
+  color: var(--text);
+  background: linear-gradient(180deg, #0d1020 0%, #131833 45%, #101528 100%);
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  width: min(1100px, 92vw);
+  margin: 0 auto;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(13, 16, 32, 0.85);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(8px);
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 72px;
+}
+
+.brand {
+  font-weight: 800;
+  letter-spacing: 0.2px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.2rem;
+  color: var(--muted);
+}
+
+.nav-links a:hover {
+  color: #fff;
+}
+
+.hero {
+  padding: 4.25rem 0 3rem;
+}
+
+.hero-layout {
+  display: grid;
+  gap: 1.75rem;
+  grid-template-columns: 1.35fr 1fr;
+  align-items: center;
+}
+
+.eyebrow {
+  margin: 0 0 0.5rem;
+  color: var(--success);
+  font-weight: 600;
+}
+
+.hero h1 {
+  margin: 0;
+  line-height: 1.16;
+  font-size: clamp(1.85rem, 4vw, 3rem);
+}
+
+.hero p {
+  color: var(--muted);
+  max-width: 66ch;
+}
+
+.tamil-line {
+  color: #e6ecff;
+  font-weight: 600;
+  margin: 0.25rem 0 1rem;
+}
+
+.hero-card {
+  background: linear-gradient(140deg, rgba(91, 124, 255, 0.22), rgba(31, 37, 64, 0.95));
+  border: 1px solid var(--outline);
+  border-radius: 18px;
+  padding: 1.4rem 1.3rem;
+  box-shadow: var(--shadow);
+}
+
+.hero-card h2 {
+  margin-top: 0;
+}
+
+.book-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #fff;
+  margin: 0.35rem 0 0;
+}
+
+.book-subtitle {
+  margin-top: 0.35rem;
+}
+
+.section-heading {
+  margin-bottom: 1rem;
+}
+
+.section-heading h2 {
+  margin-bottom: 0.2rem;
+}
+
+.section-heading p {
+  color: var(--muted);
+  margin-top: 0;
+}
+
+.books-section {
+  padding: 2.2rem 0 3rem;
+}
+
+.books-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.book-card {
+  background: var(--panel);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  padding: 1rem;
+  box-shadow: var(--shadow);
+}
+
+.book-card h3 {
+  margin-top: 0;
+  margin-bottom: 0.3rem;
+}
+
+.lang {
+  margin-top: 0;
+  color: #9fb1ff;
+  font-size: 0.95rem;
+}
+
+.card-actions {
+  margin-top: 1rem;
+  display: flex;
+  gap: 0.6rem;
+}
+
+.button {
+  display: inline-block;
+  border-radius: 10px;
+  font-weight: 600;
+  border: 1px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.button.primary {
+  background: var(--primary);
+  color: #fff;
+  padding: 0.6rem 0.95rem;
+}
+
+.button.primary:hover {
+  background: var(--primary-hover);
+}
+
+.button.secondary,
+.button.ghost {
+  border-color: var(--outline);
+  color: #e2e8ff;
+  background: rgba(255, 255, 255, 0.02);
+  padding: 0.6rem 0.95rem;
+}
+
+.button.secondary:hover,
+.button.ghost:hover {
+  border-color: #8da2ff;
+  background: rgba(141, 162, 255, 0.12);
+}
+
+.about-section {
+  padding: 2.5rem 0;
+  background: rgba(255, 255, 255, 0.03);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.about-layout {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 1.2rem;
+}
+
+.about-points {
+  margin: 0;
+  padding-left: 1.15rem;
+  color: var(--muted);
+}
+
+.contact-section {
+  padding: 2.5rem 0 3.5rem;
+}
+
+.contact-link {
+  color: #9ab0ff;
+  font-weight: 600;
+}
+
+.site-footer {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.site-footer p {
+  margin: 0;
+  padding: 1.2rem 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+@media (max-width: 900px) {
+  .hero-layout,
+  .about-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .books-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 620px) {
+  .nav {
+    min-height: 64px;
+  }
+
+  .nav-links {
+    gap: 0.7rem;
+    font-size: 0.9rem;
+  }
+
+  .books-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .card-actions {
+    flex-direction: column;
+  }
+
+  .button {
+    text-align: center;
+  }
+}
